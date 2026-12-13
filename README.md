@@ -11,9 +11,9 @@
 Также вы можете скопировать конфиг из терминала и вставить его в новый текстовый файл. Либо, чтобы скачать его файлом, выделите ссылку и нажмите Ctrl + Shift + C, затем вставьте её в адресную строку браузера. Импортируйте файл в [AmneziaWG](https://wiki.malw.link/network/vpns/amneziawg) или [AmneziaVPN](https://wiki.malw.link/network/vpns/amneziavpn).
 
 ### Вариант 2: GitHub Codespaces
-1. Перейдите по ссылке: https://github.com/ImMALWARE/bash-warp-generator/codespaces
+1. Перейдите по ссылке: https://github.com/vados-dev/bash-warp-generator/codespaces
 2. Войдите в GitHub.
-3. Нажмите **`Create codespace on main`**
+3. Нажмите **`Create codespace on master`**
 4. Дождитесь, пока среда загрузится. Это может занять 10-30 секунд.
 5. Если внизу экрана не появился терминал, нажмите в верхнем меню Терминал -> Создать терминал. Затем вставьте в терминал команду (Shift + Insert):
 ```bash
