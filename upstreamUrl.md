@@ -1,1 +1,1 @@
-@(https://github.com/ImMALWARE/bash-warp-generator.git)
+@https://github.com/ImMALWARE/bash-warp-generator.git
